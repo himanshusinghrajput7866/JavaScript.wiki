@@ -80,4 +80,4 @@ This document serves as an extensive guide to the phone’s technical specificat
 
 ---
 
-© [Year] [Your Name]. All rights reserved.
+© [@024] [Himanshu SWingh]. All rights reserved.
