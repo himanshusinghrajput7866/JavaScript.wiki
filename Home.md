@@ -17,6 +17,8 @@ Processor, jo Central Processing Unit (CPU) ke naam se bhi jaana jaata hai, phon
 **Powerful Processors Example**:
 - Snapdragon 8 Gen 3
 - Apple A18 Pro Chip
+- Snapdragon 8 Gen 3
+- Apple A17 Pro Bionic Chip
 
 **Kaise Kaam Karta Hai**: Jab aap app open karte ho, games khelte ho, ya multitasking karte ho, processor instructions ko execute karta hai. Jitne zyada cores aur high clock speed hogi, utna fast phone chalega.
 
