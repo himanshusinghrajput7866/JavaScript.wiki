@@ -23,7 +23,8 @@ Is document me hum ek smartphone ke sabhi important features aur wo kaise kam ka
 - Snapdragon 8 Gen 3
 - Apple A17 Pro Bionic Chip
 
-**Kaise Kaam Karta Hai**: Jab aap app open karte ho, games khelte ho, ya multitasking karte ho, processor instructions ko execute karta hai. Jitne zyada cores aur high clock speed hogi, utna fast phone chalega. Iska matlab hai ki hamare processor ko cores me divide kiya jata hai ki heavy task ke liye 2 alag se cores banay gaye low task ke alag cores kam clockspeed wale cores ko banaya gaya mid range kam wale tasks ke liye medium clockspeed wale cores ko istemal kiya gaya taki ham power ko bacha sake or battery bhi bacha sake agar hamne sirf high clock speed wale hi cores ko istemal kiya to hamare processor ko continious lagana padega wo bhi high clockspeed ke sath jaise ki 3.2 Ghz ke sath jisse ki hamara processor heat bhi jaldi ho jayega or battery ka consumption bhi jyada hoga. 
+**Kaise Kaam Karta Hai**:-
+- Jab aap app open karte ho, games khelte ho, ya multitasking karte ho, processor instructions ko execute karta hai. Jitne zyada cores aur high clock speed hogi, utna fast phone chalega. Iska matlab hai ki hamare processor ko cores me divide kiya jata hai ki heavy task ke liye 2 alag se cores banay gaye low task ke alag cores kam clockspeed wale cores ko banaya gaya mid range kam wale tasks ke liye medium clockspeed wale cores ko istemal kiya gaya taki ham power ko bacha sake or battery bhi bacha sake agar hamne sirf high clock speed wale hi cores ko istemal kiya to hamare processor ko continious lagana padega wo bhi high clockspeed ke sath jaise ki 3.2 Ghz ke sath jisse ki hamara processor heat bhi jaldi ho jayega or battery ka consumption bhi jyada hoga. 
 
 ---
 
