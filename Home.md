@@ -8,7 +8,7 @@ Is document me hum ek smartphone ke sabhi important features aur wo kaise kam ka
 ## Processor (CPU) ka Matlab Kya Hai?
 
 Processor, jo Central Processing Unit (CPU) ke naam se bhi jaana jaata hai, phone ka **dimag** hota hai. Yeh sabhi calculations aur tasks handle karta hai jo phone ko fast aur efficient banate hain. Mobile ke processors ko **Silicon** se banaya jata hai. Silicon se isliye banaya jata hai kyuki ye ek semiconductor hai or hamare processor me millions of transistors lage hote hai jise on/off karne ka kam karta hai silicon.
-#Or bhi reasons hai jiski wajah se silicon ko use kiya jata hai jaise ki ye **cost effective** bhi hota hai, ye **high temperature** ko handel kar sakta hai. Inhi silicons se bhi hamare transistors ko banaya jata hai.
+# Or bhi reasons hai jiski wajah se silicon ko use kiya jata hai jaise ki ye **cost effective** bhi hota hai, ye **high temperature** ko handel kar sakta hai. Inhi silicons se bhi hamare transistors ko banaya jata hai.
 Transistor ek chhota device hota hai jo bijli ke signal ko ya to bada kar deta hai (amplify karta hai) ya phir us signal ko on ya off karta hai (switch ki tarah kaam karta hai). Ye transistors chipset me lage hua hote hai or inki sankhya millions me hoti hai or har transistors ki duri (10-14)nm ki hoti hai. Mana jata hai ki in transistors ki duri ek dusre se jitni kam hoti hai hamara processor utna hi powerful or powerefficient bhi hota hai. Abhi tak ka sabse powerfull processor mobiles me Apple ke or Snapdragen ke processors ko mana jata hai kyuki in dono ne hi processors ko 3nm ki technology (har transistorn ki duri 3nm hai) pe based banaya hai jo ki bohot powerful hai.
 
 ### Types of Processors:
