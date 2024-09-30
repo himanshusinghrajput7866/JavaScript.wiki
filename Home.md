@@ -30,7 +30,7 @@ Is document me hum ek smartphone ke sabhi important features aur wo kaise kam ka
 
 ## Battery kaise Kaam Karti Hai?
 
-Battery phone ko power deti hai aur jitni badi battery hogi, utna zyada time phone chalega. Battery ka size milliampere-hour (mAh) me measure kiya jaata hai. Iska matlb ye nahi hai ki jis phone me 5000 mah ki battery jyada chalegi or jis phone me 3200 mAh battery hai wo kam chalega. Wo phone ke parts pe bhi depend karta hai ki phone me kis type ka kis quality ka parts lagaya gaya hai display LCD to nahi Amoled to hai na Processor kam nanometer wala means powerefficient hai ki nahi battery or battery aachi quality hai ki nahi ye sare reasons depend karti hai battery kaise kam karegi phone me or kitne der kam karegi phone me.
+Battery phone ko power deti hai aur jitni badi battery hogi, utna zyada time tak phone chalega. Battery ka size milliampere-hour (mAh) me measure kiya jaata hai. Iska matlb ye nahi hai ki jis phone me 5000 mah ki battery jyada chalegi or jis phone me 3200 mAh battery hai wo kam chalega. Wo phone ke parts pe bhi depend karta hai ki phone me kis type ka kis quality ka parts lagaya gaya hai display LCD to nahi Amoled to hai na Processor kam nanometer wala means powerefficient hai ki nahi battery or battery aachi quality hai ki nahi ye sare reasons depend karti hai battery kaise kam karegi phone me or kitne der kam karegi phone me.
 
 ### Battery Types:
 - **Lithium-Ion (Li-ion)**: Commonly used, efficient, but time ke saath degrade hoti hai.
